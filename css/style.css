@@ -1,0 +1,136 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background: #f5f7fc;
+}
+
+/* En-tête */
+header {
+    background: #1e3a8a;
+    color: white;
+    padding: 25px 30px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0;
+    opacity: 0.85;
+}
+
+/* Navigation */
+nav {
+    background: #e0e7ff;
+    padding: 0 30px;
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    padding: 12px 16px;
+    color: #1e3a8a;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #c7d2fe;
+}
+
+nav a.actif {
+    background: #1e3a8a;
+    color: white;
+    font-weight: bold;
+}
+
+/* Contenu principal */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+h2 {
+    color: #1e3a8a;
+}
+
+h3 {
+    color: #4338ca;
+    margin-top: 25px;
+}
+
+/* Tableaux */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+thead {
+    background: #e0e7ff;
+}
+
+/* Badge */
+.badge {
+    background: #16a34a;
+    color: white;
+    font-size: 0.75em;
+    padding: 3px 7px;
+    border-radius: 4px;
+}
+
+/* Formulaire */
+form label,
+form input,
+form textarea {
+    display: block;
+    width: 100%;
+}
+
+form label {
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    background: #1e3a8a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #4338ca;
+}
+
+/* Pied de page */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    background: #e0e7ff;
+}
